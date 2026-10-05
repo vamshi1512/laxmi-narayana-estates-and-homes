@@ -1,0 +1,68 @@
+name: Quality and security
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run type-check
+      - run: npm run build
+      - name: Test against production server
+        env:
+          TEST_BASE_URL: http://127.0.0.1:3000
+        run: |
+          npm run start > "$RUNNER_TEMP/lne-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:3000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:3000/ > /dev/null
+          npm test
+      - run: npm audit --omit=dev --audit-level=high
+      - run: python3 scripts/scan-secrets.py
+  database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: disposable-ci-fixture
+          POSTGRES_DB: platform_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Apply clean schema and verify RLS
+        env:
+          PGHOST: localhost
+          PGPORT: '5432'
+          PGUSER: postgres
+          PGPASSWORD: disposable-ci-fixture
+          PGDATABASE: platform_test
+        run: |
+          psql -v ON_ERROR_STOP=1 -f tests/supabase-fixture.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/migrations/001_platform.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/migrations/002_owner_workflows.sql
+          psql -v ON_ERROR_STOP=1 -f tests/supabase-rls.sql

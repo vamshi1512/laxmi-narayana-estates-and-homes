@@ -1,0 +1,9 @@
+.local-data
+.env*
+!.env.example
+tmp
+output
+.git
+data/source
+docs
+tests

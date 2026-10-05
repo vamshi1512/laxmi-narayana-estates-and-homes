@@ -1,0 +1,8 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+# Preserve brochure extraction whitespace as source evidence.
+data/source/** -whitespace

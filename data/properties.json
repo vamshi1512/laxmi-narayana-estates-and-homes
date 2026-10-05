@@ -1,0 +1,517 @@
+[
+  {
+    "id": "jaitra",
+    "slug": "jaitra",
+    "name": "Praneeth KKR’s Pranav Jaitra",
+    "developer": "Praneeth Group",
+    "category": "Apartments",
+    "transactionType": "Buy",
+    "location": "Hydernagar, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "Nature-themed apartments with landscaped gardens and a rooftop clubhouse.",
+    "longDescription": "Nature-themed apartments with landscaped gardens and a rooftop clubhouse. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "2 BHK",
+      "3 BHK",
+      "3.5 BHK"
+    ],
+    "sizeText": "Floor plans up to 3,624 sq ft",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "P02200003569",
+    "approval": "GHMC permit 1/C24/09439/2021",
+    "highlights": [
+      "Nature-themed community",
+      "4.79-acre site in the brochure",
+      "Rooftop swimming pool"
+    ],
+    "amenities": [
+      "Gym",
+      "Library",
+      "Multipurpose hall",
+      "Swimming pool",
+      "Badminton court",
+      "Landscaped gardens"
+    ],
+    "locationAdvantages": [
+      "Miyapur Metro",
+      "Hafeezpet MMTS",
+      "JNTU"
+    ],
+    "images": [
+      "/images/projects/jaitra/2.webp",
+      "/images/projects/jaitra/1.webp",
+      "/images/projects/jaitra/3.webp"
+    ],
+    "floorPlans": [
+      "/images/projects/jaitra/plan-1.webp"
+    ],
+    "brochureUrl": "/brochures/jaitra.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 0,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "ixora",
+    "slug": "ixora",
+    "name": "Praneeth Pranav Ixora",
+    "developer": "Praneeth Group",
+    "category": "Apartments",
+    "transactionType": "Buy",
+    "location": "JNTU / Hydernagar, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "High-rise living with spacious homes, landscaped outdoor spaces and Club Ixora.",
+    "longDescription": "High-rise living with spacious homes, landscaped outdoor spaces and Club Ixora. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "2 BHK",
+      "2.5 BHK",
+      "3 BHK",
+      "3.5 BHK"
+    ],
+    "sizeText": "1,356–3,130 sq ft (brochure plans)",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "",
+    "highlights": [
+      "High-rise community",
+      "50,000 sq ft clubhouse in brochure",
+      "Lake and city outlooks illustrated"
+    ],
+    "amenities": [
+      "Swimming pool",
+      "Gym",
+      "Yoga space",
+      "Indoor games",
+      "Library",
+      "Landscaped gardens"
+    ],
+    "locationAdvantages": [
+      "JNTU",
+      "Hydernagar"
+    ],
+    "images": [
+      "/images/projects/ixora/1.webp",
+      "/images/projects/ixora/2.webp",
+      "/images/projects/ixora/3.webp"
+    ],
+    "floorPlans": [],
+    "brochureUrl": "/brochures/ixora.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 1,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "grove-park",
+    "slug": "grove-park",
+    "name": "Praneeth Pranav Grove Park",
+    "developer": "Praneeth Group",
+    "category": "Villas",
+    "transactionType": "Buy",
+    "location": "Hyderabad — confirm site address",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "Spanish-inspired triplex villas arranged around a landscaped, lakeside setting.",
+    "longDescription": "Spanish-inspired triplex villas arranged around a landscaped, lakeside setting. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "Triplex villas"
+    ],
+    "sizeText": "2,176–4,566 sq ft (saleable area)",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "HMDA / RERA approval stated in brochure; number not supplied",
+    "highlights": [
+      "Spanish-inspired architecture",
+      "Plots from 167–350 sq yd in brochure",
+      "Triplex layouts"
+    ],
+    "amenities": [
+      "Clubhouse",
+      "Gym",
+      "Children’s play area",
+      "Swimming pool",
+      "Indoor games"
+    ],
+    "locationAdvantages": [
+      "Nehru Outer Ring Road",
+      "Gandimaisamma"
+    ],
+    "images": [
+      "/images/projects/grove-park/1.webp",
+      "/images/projects/grove-park/2.webp",
+      "/images/projects/grove-park/3.webp"
+    ],
+    "floorPlans": [
+      "/images/projects/grove-park/plan-1.webp"
+    ],
+    "brochureUrl": "/brochures/grove-park.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 2,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "knightwoods",
+    "slug": "knightwoods",
+    "name": "Praneeth Pranav Knightwoods",
+    "developer": "Praneeth Group",
+    "category": "Villas",
+    "transactionType": "Buy",
+    "location": "Beeramguda, near Patancheru",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "Duplex and triplex villas with considered layouts and shared recreation spaces.",
+    "longDescription": "Duplex and triplex villas with considered layouts and shared recreation spaces. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "Duplex villas",
+      "Triplex villas"
+    ],
+    "sizeText": "1,800–2,441 sq ft (selected brochure plans)",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "P01100003123",
+    "approval": "GHMC permit 1/C22/07679/2021",
+    "highlights": [
+      "Duplex and triplex layouts",
+      "Landscaped community",
+      "Dedicated clubhouse"
+    ],
+    "amenities": [
+      "Swimming pool",
+      "Gym",
+      "Badminton court",
+      "Tennis court",
+      "Jogging track",
+      "Children’s play area"
+    ],
+    "locationAdvantages": [
+      "Beeramguda",
+      "Patancheru"
+    ],
+    "images": [
+      "/images/projects/knightwoods/1.webp",
+      "/images/projects/knightwoods/2.webp",
+      "/images/projects/knightwoods/3.webp"
+    ],
+    "floorPlans": [
+      "/images/projects/knightwoods/plan-1.webp"
+    ],
+    "brochureUrl": "/brochures/knightwoods.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 3,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "aranya-retreat",
+    "slug": "aranya-retreat",
+    "name": "Aranya Retreat",
+    "developer": "Developer details on request",
+    "category": "Farm Lands",
+    "transactionType": "Buy",
+    "location": "Sadashivpet, Telangana",
+    "city": "Sangareddy",
+    "state": "Telangana",
+    "shortDescription": "A farmland venture near Sadashivpet with demarcated plots and planned utilities.",
+    "longDescription": "A farmland venture near Sadashivpet with demarcated plots and planned utilities. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "Farm plots"
+    ],
+    "sizeText": "From 3.4 guntas (brochure)",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "",
+    "highlights": [
+      "Demarcated farm plots",
+      "30 ft rustic roads",
+      "Border plantation"
+    ],
+    "amenities": [
+      "Water provision",
+      "Electricity provision",
+      "Border plantation"
+    ],
+    "locationAdvantages": [
+      "Sadashivpet",
+      "Sangareddy"
+    ],
+    "images": [],
+    "floorPlans": [],
+    "brochureUrl": "/brochures/aranya-retreat.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 4,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "sterling-orchids",
+    "slug": "sterling-orchids",
+    "name": "Sterling Orchids Phase 2",
+    "developer": "Sterling Homes",
+    "category": "Apartments",
+    "transactionType": "Buy",
+    "location": "Mallampet, near Bachupally",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "Apartments in Mallampet beside the Outer Ring Road, close to Bachupally.",
+    "longDescription": "Apartments in Mallampet beside the Outer Ring Road, close to Bachupally. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "2 BHK",
+      "3 BHK"
+    ],
+    "sizeText": "Contact for verified area details",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "",
+    "highlights": [
+      "Mallampet location",
+      "2 and 3 BHK plans",
+      "ORR service road access"
+    ],
+    "amenities": [
+      "Security cameras",
+      "Passenger lifts",
+      "Common-area power backup"
+    ],
+    "locationAdvantages": [
+      "Bachupally",
+      "Outer Ring Road"
+    ],
+    "images": [],
+    "floorPlans": [],
+    "brochureUrl": "/brochures/sterling-orchids.pdf",
+    "featured": true,
+    "status": "published",
+    "order": 5,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision. A separate MEGA project appears on page 6; its amenities have not been attributed to Orchids Phase 2.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "aavaas",
+    "slug": "aavaas",
+    "name": "Aavaas Hyderabad",
+    "developer": "Nebula Realty / Nebula Infraspace LLP",
+    "category": "Apartments",
+    "transactionType": "Buy",
+    "location": "Ameenpur / Miyapur, Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "A residential community with compact, thoughtfully planned homes and shared lifestyle spaces.",
+    "longDescription": "A residential community with compact, thoughtfully planned homes and shared lifestyle spaces. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "1 BHK",
+      "2 BHK"
+    ],
+    "sizeText": "565–861 sq ft (super built-up)",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "P02200000223",
+    "approval": "",
+    "highlights": [
+      "1 and 2 BHK homes",
+      "Vaastu-compliant plans",
+      "Open landscaped areas"
+    ],
+    "amenities": [
+      "Gym",
+      "Library",
+      "Children’s play area",
+      "Jogging track",
+      "Multipurpose sports court",
+      "Community hall"
+    ],
+    "locationAdvantages": [
+      "Bollaram Road, Coca-Cola Junction",
+      "Miyapur Metro"
+    ],
+    "images": [
+      "/images/projects/aavaas/1.webp"
+    ],
+    "floorPlans": [
+      "/images/projects/aavaas/plan-1.webp"
+    ],
+    "brochureUrl": "/brochures/aavaas.pdf",
+    "featured": false,
+    "status": "published",
+    "order": 6,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision. Brochure location wording varies between Miyapur, Bachupally and its project address at Ameenapura; the project address is retained and clarification is required.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "riverside",
+    "slug": "riverside",
+    "name": "RRR Riverside",
+    "developer": "Real Stone",
+    "category": "Farm Lands",
+    "transactionType": "Buy",
+    "location": "Peddapur, Sangareddy",
+    "city": "Sangareddy",
+    "state": "Telangana",
+    "shortDescription": "A farmland layout in Peddapur, Sangareddy with community recreation illustrated in the brochure.",
+    "longDescription": "A farmland layout in Peddapur, Sangareddy with community recreation illustrated in the brochure. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [
+      "Farm plots"
+    ],
+    "sizeText": "Contact for verified plot sizes",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "",
+    "highlights": [
+      "31-acre layout in brochure",
+      "40 ft main road",
+      "30 ft inner roads"
+    ],
+    "amenities": [
+      "Clubhouse with cottages",
+      "Swimming pool",
+      "Park",
+      "Children’s play area",
+      "Jogging track",
+      "Avenue plantation"
+    ],
+    "locationAdvantages": [
+      "Sangareddy",
+      "IIT Kandi",
+      "Mumbai Highway"
+    ],
+    "images": [],
+    "floorPlans": [],
+    "brochureUrl": "/brochures/riverside.pdf",
+    "featured": false,
+    "status": "published",
+    "order": 7,
+    "sourceNote": "Details are transcribed from the supplied brochure, not a current inventory or independent regulatory verification. Images are architectural impressions; confirm specifications, approvals and availability before a decision.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "solitaire",
+    "slug": "solitaire",
+    "name": "Praneeth Pranav Solitaire",
+    "developer": "Praneeth Group",
+    "category": "Apartments",
+    "transactionType": "Buy",
+    "location": "Hyderabad — confirm site address",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "shortDescription": "An apartment development illustrated in a tentative Praneeth brochure. Confirm current specifications directly.",
+    "longDescription": "An apartment development illustrated in a tentative Praneeth brochure. Confirm current specifications directly. Explore this project with Laxmi Narayana Estates and Homes. Our team can help you understand the brochure, discuss your requirements and arrange a visit subject to confirmation.",
+    "configurations": [],
+    "sizeText": "Contact for confirmed configurations",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "",
+    "highlights": [
+      "Apartment development",
+      "Illustrated community landscaping"
+    ],
+    "amenities": [],
+    "locationAdvantages": [],
+    "images": [
+      "/images/projects/solitaire/1.webp",
+      "/images/projects/solitaire/2.webp",
+      "/images/projects/solitaire/3.webp"
+    ],
+    "floorPlans": [
+      "/images/projects/solitaire/plan-1.webp"
+    ],
+    "brochureUrl": "/brochures/solitaire.pdf",
+    "featured": false,
+    "status": "published",
+    "order": 8,
+    "sourceNote": "The source is explicitly marked “Tentative Brochure”. All plans, imagery and specifications are tentative and need current confirmation.",
+    "createdAt": "2026-10-05T00:00:00Z",
+    "updatedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "id": "royal-heights",
+    "slug": "royal-heights",
+    "name": "Royal Heights",
+    "developer": "Yugandhar Real Stone",
+    "category": "Plots",
+    "transactionType": "Buy",
+    "location": "Sadashivpet Municipal Layout",
+    "city": "Sadashivpet",
+    "state": "Telangana",
+    "shortDescription": "DTCP-approved villa plots at Sadashivpet Municipal Layout, as represented in the supplied brochure.",
+    "longDescription": "Royal Heights by Yugandhar Real Stone is presented as an approximately 17-acre villa plot layout at Sadashivpet Municipal Layout, Telangana. The brochure represents a DTCP and TG RERA layout with roads, underground services and community provisions. Contact Rajeev for current plot sizes, approved documents, pricing and availability.",
+    "configurations": [
+      "Villa Plots",
+      "Residential Plots"
+    ],
+    "sizeText": "Approximately 17-acre layout; individual plot sizes on request",
+    "priceText": "Contact for Latest Price",
+    "availabilityStatus": "Availability on Request",
+    "rera": "",
+    "approval": "Brochure states DTCP & TG RERA layout. LP No. 0002/LO/3054/2024. Separate RERA registration number requires confirmation.",
+    "highlights": [
+      "Approximately 17-acre layout",
+      "DTCP & TG RERA layout, as represented in the brochure",
+      "100 ft main road",
+      "40 ft and 33 ft CC roads",
+      "Bank loan availability, as stated in the brochure"
+    ],
+    "amenities": [
+      "Compound wall with entrance arch",
+      "Underground drainage",
+      "Underground electricity",
+      "Underground cabling",
+      "Avenue plantation / footpath",
+      "Overhead tank",
+      "Water connection to every plot",
+      "Elder seating areas",
+      "Peaceful environment",
+      "Jogging track",
+      "Street lights",
+      "Kids play area",
+      "24/7 security"
+    ],
+    "locationAdvantages": [
+      "Approx. 1.5 km — Sadashivpet Town (brochure claim)",
+      "Approx. 4.5 km — Mumbai Highway (brochure claim)",
+      "Approx. 12 km — Regional Ring Road (RRR) (brochure claim)",
+      "Approx. 6 km — MRF Manufacturing Unit (brochure claim)",
+      "Approx. 8 km — Mominpet (brochure claim)",
+      "Approx. 14 km — Samyuktha International School (brochure claim)",
+      "Approx. 20 km — Government Medical College Sangareddy (brochure claim)",
+      "Approx. 20 km — Woxsen University (brochure claim)",
+      "Approx. 25 km — IIT Hyderabad (brochure claim)",
+      "Approx. 35 km — ORR / Patancheru (brochure claim)",
+      "Approx. 35 km — Shankarpalli (brochure claim)",
+      "Approx. 40 km — Proposed NIMZ (brochure claim)",
+      "Approx. 55 km — Gachibowli (brochure claim)"
+    ],
+    "images": [
+      "/images/projects/royal-heights/entrance-render.webp"
+    ],
+    "floorPlans": [],
+    "brochureUrl": "/brochures/royal-heights.pdf",
+    "featured": false,
+    "status": "published",
+    "order": 10,
+    "sourceNote": "Source: DOC-20241009-WA0008.pdf, pages 1–3. Regulatory statements, amenities, bank loan availability and approximate distances are brochure-provided claims, not independently verified guarantees. Entrance visual is an architectural impression. No current price, inventory or separate RERA number was supplied. Developer: Yugandhar Real Stone; consultation and enquiries through Laxmi Narayana Estates and Homes / Rajeev.",
+    "createdAt": "2026-10-05T00:00:00.000Z",
+    "updatedAt": "2026-10-05T00:00:00.000Z"
+  }
+]
