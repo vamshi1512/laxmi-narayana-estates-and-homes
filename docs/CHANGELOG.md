@@ -4,7 +4,8 @@
 
 - Completed the existing Resend notification content, safe failure handling, bounded delivery timeout and per-record provider idempotency. Live owner email receipt is pending external provider authorization.
 - Added optional centrally managed secondary call number, editable in Settings and visible in Contact/footer/organization contact points. Primary Call and WhatsApp remain unchanged.
-- Verified Netlify’s official badge setting says the badge is not shown; no CSS hiding workaround was added.
+- Verified Netlify’s official badge setting is off and live contact controls are unobstructed at all nine requested widths; no CSS hiding workaround was added.
+- Deployed to the existing Netlify project; verified editable settings, both phone links, JSON-LD, all ten records and 15 passing automated tests. GitHub application/database CI passed.
 
 
 ## 2026-10-05 — production handover preparation
