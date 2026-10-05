@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-10-05 — enquiry alerts and secondary contact
+
+- Completed the existing Resend notification content, safe failure handling, bounded delivery timeout and per-record provider idempotency. Live owner email receipt is pending external provider authorization.
+- Added optional centrally managed secondary call number, editable in Settings and visible in Contact/footer/organization contact points. Primary Call and WhatsApp remain unchanged.
+- Verified Netlify’s official badge setting says the badge is not shown; no CSS hiding workaround was added.
+
+
 ## 2026-10-05 — production handover preparation
 
 - Preserved the existing responsive navy/gold portal, By KRV branding and all ten brochure-backed projects.

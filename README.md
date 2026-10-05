@@ -110,3 +110,15 @@ Admin authorization is enforced at server boundaries and RLS. Customer records/n
 - [Brochure source review](data/SOURCE_REVIEW.md)
 
 Confirm business TGRERA, current prices/availability, missing approvals/location details, official logo, final domain and legal/retention wording before public launch. Live Supabase and owner authentication are verified. Resend delivery is deferred; browser upload permission and device installation checks remain pending.
+
+## Contact numbers and enquiry notifications
+
+- Primary contact / Rajeev: **+91 96698 89777**
+- Secondary contact (calls only): **+91 98859 97666**
+- WhatsApp: **+91 96698 89777**
+
+Admin → Settings edits Primary contact number, Secondary contact number (optional, calls only), and WhatsApp number. Clear the secondary field to remove it. Header and mobile sticky actions continue using the primary number. Both call numbers appear in the footer and Contact page. Settings use the existing Supabase JSON business record; no table/schema replacement is needed.
+
+The existing server-only Resend service sends notifications after enquiries are saved. Messages include enquiry details, India-local timestamp, source, customer Call/WhatsApp links and the private dashboard link. A stable enquiry-ID idempotency key prevents repeated provider attempts for one record from sending duplicate emails. Provider/scheduling failures are logged without credentials or customer data and never turn a stored enquiry into a failed public submission.
+
+**Live email verification remains pending provider authorization and actual receipt in Rajeev’s inbox. Do not describe email delivery as enabled until that check passes.** Netlify must hold server-only `RESEND_API_KEY`, `EMAIL_FROM`, and `OWNER_NOTIFICATION_EMAIL` (Rajeev’s business Gmail); never commit their values. The default resend.dev sender can only deliver to the Resend account email. Sending to a different recipient requires an owned, verified sender domain.

@@ -35,7 +35,14 @@ export async function POST(req: NextRequest) {
       createdAt: new Date().toISOString(),
     };
     await addRecord("enquiries", record);
-    after(() => notifyOwner(record));
+    try {
+      after(() => notifyOwner(record));
+    } catch {
+      // Persistence succeeded: scheduling failures must not invite a duplicate submission.
+      console.error("Owner notification scheduling failed", {
+        enquiryId: record.id,
+      });
+    }
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json(

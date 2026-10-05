@@ -116,3 +116,15 @@ Read the error, check connectivity, keep a copy of unsaved text and try again on
 ### 24. Technical support
 
 Developer/support name and contact: **TO BE FILLED AT HANDOVER**. Testing website: **https://laxmi-narayana-estates.netlify.app/**. Final custom domain is pending.
+
+## Contact numbers and enquiry notifications
+
+- Primary contact / Rajeev: **+91 96698 89777**
+- Secondary contact (calls only): **+91 98859 97666**
+- WhatsApp: **+91 96698 89777**
+
+Admin → Settings edits Primary contact number, Secondary contact number (optional, calls only), and WhatsApp number. Clear the secondary field to remove it. Header and mobile sticky actions continue using the primary number. Both call numbers appear in the footer and Contact page. Settings use the existing Supabase JSON business record; no table/schema replacement is needed.
+
+The existing server-only Resend service sends notifications after enquiries are saved. Messages include enquiry details, India-local timestamp, source, customer Call/WhatsApp links and the private dashboard link. A stable enquiry-ID idempotency key prevents repeated provider attempts for one record from sending duplicate emails. Provider/scheduling failures are logged without credentials or customer data and never turn a stored enquiry into a failed public submission.
+
+**Live email verification remains pending provider authorization and actual receipt in Rajeev’s inbox. Do not describe email delivery as enabled until that check passes.** Netlify must hold server-only `RESEND_API_KEY`, `EMAIL_FROM`, and `OWNER_NOTIFICATION_EMAIL` (Rajeev’s business Gmail); never commit their values. The default resend.dev sender can only deliver to the Resend account email. Sending to a different recipient requires an owned, verified sender domain.

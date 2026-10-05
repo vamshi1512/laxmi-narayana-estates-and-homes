@@ -164,6 +164,12 @@ export function Footer({ notice }: { notice: string }) {
             <Phone size={15} />
             {business.phone}
           </a>
+          {business.secondaryPhone && (
+            <a href={business.secondaryTel}>
+              <Phone size={15} />
+              {business.secondaryPhone}
+            </a>
+          )}
           <a className="email" href={"mailto:" + business.email}>
             <Mail size={15} />
             {business.email}

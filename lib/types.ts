@@ -66,6 +66,7 @@ export type Settings = {
   businessName?: string;
   contactPerson?: string;
   primaryPhone?: string;
+  secondaryPhone?: string;
   whatsappNumber?: string;
   email?: string;
   officeAddress?: string;

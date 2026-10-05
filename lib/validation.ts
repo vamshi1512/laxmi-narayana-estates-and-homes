@@ -129,6 +129,9 @@ export const settingsSchema = z.object({
   businessName: z.string().trim().min(2).max(180),
   contactPerson: z.string().trim().min(2).max(100),
   primaryPhone: z.string().regex(/^\+?[\d\s()-]{10,18}$/),
+  secondaryPhone: z
+    .union([z.literal(""), z.string().regex(/^\+?[\d\s()-]{10,18}$/)])
+    .optional(),
   whatsappNumber: z.string().regex(/^\+?[\d\s()-]{10,18}$/),
   email: z.email(),
   officeAddress: z.string().trim().min(5).max(1000),

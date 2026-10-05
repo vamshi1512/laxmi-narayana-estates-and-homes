@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { filterProperties, bySlug } from "../lib/filter";
-import { whatsapp } from "../lib/contact";
+import { contactFromSettings, whatsapp } from "../lib/contact";
 import {
   enquirySchema,
   submissionSchema,
@@ -207,5 +207,17 @@ test("settings validate contact fields and map URLs reject unsafe hosts", async 
       ...seedProperties[0],
       googleMapsUrl: "https://maps.app.goo.gl/valid",
     }).success,
+  );
+});
+
+test("secondary contact is optional and never changes primary WhatsApp", () => {
+  const s = { tagline: "Trust", notice: "", secondaryPhone: "+91 98859 97666" };
+  const contact = contactFromSettings(s);
+  assert.equal(contact.secondaryTel, "tel:+919885997666");
+  assert.equal(contact.tel, "tel:+919669889777");
+  assert.equal(new URL(whatsapp()).pathname, "/919669889777");
+  assert.equal(
+    contactFromSettings({ ...s, secondaryPhone: "" }).secondaryPhone,
+    "",
   );
 });

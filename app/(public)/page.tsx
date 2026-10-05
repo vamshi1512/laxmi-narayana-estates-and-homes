@@ -310,6 +310,14 @@ export default async function Home() {
             "@type": "RealEstateAgent",
             name: business.name,
             telephone: business.phone,
+            contactPoint: [business.phone, business.secondaryPhone]
+              .filter(Boolean)
+              .map((telephone) => ({
+                "@type": "ContactPoint",
+                telephone,
+                contactType: "customer service",
+                areaServed: "IN",
+              })),
             email: business.email,
             address: {
               "@type": "PostalAddress",

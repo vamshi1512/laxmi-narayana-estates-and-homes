@@ -111,8 +111,14 @@ export default async function Page({
               <h2>Rajeev</h2>
               <a href={business.tel}>
                 <Phone />
-                {business.phone}
+                Primary · {business.phone}
               </a>
+              {business.secondaryPhone && (
+                <a href={business.secondaryTel}>
+                  <Phone />
+                  Secondary · {business.secondaryPhone}
+                </a>
+              )}
               <a className="email" href={"mailto:" + business.email}>
                 <Mail />
                 {business.email}

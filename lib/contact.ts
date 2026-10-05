@@ -1,6 +1,7 @@
 export const business = {
   name: "Laxmi Narayana Estates and Homes",
   phone: "+91 96698 89777",
+  secondaryPhone: "+91 98859 97666",
   tel: "tel:+919669889777",
   email: "krvlaxminarayanaestatesandhome@gmail.com",
   address:
@@ -31,6 +32,10 @@ export function contactFromSettings(s: import("./types").Settings) {
   return {
     name: s.businessName || business.name,
     phone,
+    secondaryPhone: s.secondaryPhone ?? business.secondaryPhone,
+    secondaryTel:
+      "tel:+" +
+      internationalNumber(s.secondaryPhone ?? business.secondaryPhone),
     tel: "tel:+" + internationalNumber(phone),
     email: s.email || business.email,
     address: s.officeAddress || business.address,

@@ -114,3 +114,15 @@ GitHub restores source, not live data/media. Back up PostgreSQL through provider
 ## Deployment verification record
 
 Production build on Netlify passed. Local lint, type-check, tests and production build passed before deployment; all 14 tests also passed against production. Live RLS denied anonymous and authenticated non-owner private access and mutations. All customer/public routes, ten brochures, manifest/icons and public bundle secret checks passed. Owner UI publication and private lead workflows passed; disposable QA records were removed. Image/PDF browser-upload verification remains pending Chrome file-access approval. Actual phone PWA installation and client business/content acceptance remain to be checked.
+
+## Contact numbers and enquiry notifications
+
+- Primary contact / Rajeev: **+91 96698 89777**
+- Secondary contact (calls only): **+91 98859 97666**
+- WhatsApp: **+91 96698 89777**
+
+Admin → Settings edits Primary contact number, Secondary contact number (optional, calls only), and WhatsApp number. Clear the secondary field to remove it. Header and mobile sticky actions continue using the primary number. Both call numbers appear in the footer and Contact page. Settings use the existing Supabase JSON business record; no table/schema replacement is needed.
+
+The existing server-only Resend service sends notifications after enquiries are saved. Messages include enquiry details, India-local timestamp, source, customer Call/WhatsApp links and the private dashboard link. A stable enquiry-ID idempotency key prevents repeated provider attempts for one record from sending duplicate emails. Provider/scheduling failures are logged without credentials or customer data and never turn a stored enquiry into a failed public submission.
+
+**Live email verification remains pending provider authorization and actual receipt in Rajeev’s inbox. Do not describe email delivery as enabled until that check passes.** Netlify must hold server-only `RESEND_API_KEY`, `EMAIL_FROM`, and `OWNER_NOTIFICATION_EMAIL` (Rajeev’s business Gmail); never commit their values. The default resend.dev sender can only deliver to the Resend account email. Sending to a different recipient requires an owned, verified sender domain.

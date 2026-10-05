@@ -26,6 +26,7 @@ const initial: Database = {
     businessName: business.name,
     contactPerson: "Rajeev",
     primaryPhone: business.phone,
+    secondaryPhone: business.secondaryPhone,
     whatsappNumber: business.phone,
     email: business.email,
     officeAddress: business.address,

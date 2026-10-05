@@ -1105,7 +1105,8 @@ export function SettingsEditor({ initial }: { initial: Settings }) {
         [
           ["businessName", "Business name"],
           ["contactPerson", "Contact person"],
-          ["primaryPhone", "Primary phone"],
+          ["primaryPhone", "Primary contact number"],
+          ["secondaryPhone", "Secondary contact number (optional, calls only)"],
           ["whatsappNumber", "WhatsApp number"],
           ["email", "Email"],
           ["officeAddress", "Office address"],
