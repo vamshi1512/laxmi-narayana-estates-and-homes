@@ -109,7 +109,7 @@ Admin authorization is enforced at server boundaries and RLS. Customer records/n
 - [Changelog](docs/CHANGELOG.md)
 - [Brochure source review](data/SOURCE_REVIEW.md)
 
-Confirm business TGRERA, current prices/availability, missing approvals/location details, official logo, final domain and legal/retention wording before public launch. Live Supabase and owner authentication are verified. Resend delivery is deferred; browser upload permission and device installation checks remain pending.
+Confirm business TGRERA, current prices/availability, missing approvals/location details, official logo, final domain and legal/retention wording before public launch. Live Supabase and owner authentication are verified. Resend provider delivery is verified; Rajeev’s personal inbox confirmation, browser upload permission and device installation checks remain pending.
 
 ## Contact numbers and enquiry notifications
 
@@ -121,6 +121,14 @@ Admin → Settings edits Primary contact number, Secondary contact number (optio
 
 The existing server-only Resend service sends notifications after enquiries are saved. Messages include enquiry details, India-local timestamp, source, customer Call/WhatsApp links and the private dashboard link. A stable enquiry-ID idempotency key prevents repeated provider attempts for one record from sending duplicate emails. Provider/scheduling failures are logged without credentials or customer data and never turn a stored enquiry into a failed public submission.
 
-**Live email verification remains pending provider authorization and actual receipt in Rajeev’s inbox. Do not describe email delivery as enabled until that check passes.** Netlify must hold server-only `RESEND_API_KEY`, `EMAIL_FROM`, and `OWNER_NOTIFICATION_EMAIL` (Rajeev’s business Gmail); never commit their values. The default resend.dev sender can only deliver to the Resend account email. Sending to a different recipient requires an owned, verified sender domain.
+**Resend is configured in production and one live Royal Heights QA notification was marked delivered to Rajeev’s Gmail. Personal inbox receipt remains unconfirmed; Rajeev will verify it himself. Do not label inbox receipt PASS before his confirmation.** Netlify must hold server-only `RESEND_API_KEY`, `EMAIL_FROM`, and `OWNER_NOTIFICATION_EMAIL` (Rajeev’s business Gmail); never commit their values. The default resend.dev sender can only deliver to the Resend account email. Sending to a different recipient requires an owned, verified sender domain.
 
 Live verification for the secondary contact update: production homepage, Contact page, Royal Heights and Admin Settings were checked at 320, 360, 375, 390, 430, 768, 1024, 1280 and 1440 pixels. No horizontal overflow or long-email overflow was found. Both phone links and primary WhatsApp are correct, settings save preserves all three values, and organization JSON-LD includes both call contacts. Netlify’s official badge setting is off and no badge appeared on these live pages. All 15 automated tests, build, type-check, lint and secret scan passed; production RLS remains intact. All ten published properties were preserved.
+
+### Live notification verification — 5 October 2026
+
+One public Royal Heights enquiry succeeded and was stored privately with status New. It appeared in Admin → Enquiries; the owner status update and private note worked. Resend recorded exactly one delivered notification to **krvlaxminarayanaestatesandhome@gmail.com**, including the name, controlled QA phone, customer email, property, enquiry type, message, India-local timestamp and source. Customer Call/WhatsApp links and the production private dashboard link were verified. Viewing, updating and deleting the QA record produced no additional notification. The QA enquiry and its note were removed selectively; real enquiries and all ten properties were preserved.
+
+The sending-only API key is stored as a production secret in the existing Netlify site. No secret is in GitHub or public JavaScript. The initial client test uses the Resend account belonging to Rajeev’s email and its supported test sender; no paid domain was purchased. That sender is restricted to the Resend account’s own email. A future change of notification recipient requires a supported verified sender/domain or corresponding account setup.
+
+**Verification distinction:** provider delivery = PASS; actual personal Gmail inbox receipt = awaiting Rajeev. At the user’s request, the agent did not sign into Rajeev’s personal Gmail. Rajeev should look for “New Property Enquiry — Royal Heights” (including Spam) and confirm there is one copy with “LNE Email QA”. Notification readiness is not a guarantee that Gmail places every future email in Inbox.
