@@ -1,6 +1,12 @@
 # Deployment guide
 
-Target: private personal GitHub repository → Vercel Next.js → Supabase Auth/Postgres/Storage. Optional Resend. Public/admin share one application. No live deployment is currently configured.
+Live client-testing deployment: private GitHub repository → Netlify Free Next.js → Supabase Free Auth/Postgres/Storage. Public/admin share one application. Resend is deferred. Vercel Hobby was not used because this is a commercial business website and the owner requires no-cost hosting.
+
+Public: https://laxmi-narayana-estates.netlify.app/
+
+Owner login: https://laxmi-narayana-estates.netlify.app/admin/login
+
+Supabase project: `laxmi-narayana-estates`, reference `dwfovdwtdcabcyuxqvli`, Tokyo region (`ap-northeast-1`). Migrations 001 and 002 applied in order; ten projects seeded, signup disabled, one confirmed owner with owner profile, business settings saved. No secrets are documented here.
 
 ## 1. Create Supabase
 
@@ -52,14 +58,16 @@ node --env-file=.env.local scripts/verify-supabase.mjs
 
 Default seed inserts missing project IDs and preserves owner edits. `--update-existing` overwrites seed-matching records: only use deliberately after backup. Check ten published records and brochures. Settings initially use known business defaults; save them in admin when reviewing.
 
-## 4. Import in Vercel
+## 4. Existing Netlify production project
 
-1. Sign in to the intended Vercel account, choose Add New Project → Import Git Repository.
-2. Authorise Vercel GitHub integration for the private `vamshi1512/laxmi-narayana-estates-and-homes` repository. Keep repository private.
-3. Select Next.js, root directory repository root, Node 22 or a supported newer version, install `npm ci`, build `npm run build`, default Next.js output.
-4. Add the four variables above to the intended Preview/Production environments. **Do not add LOCAL_ADMIN_EMAIL/PASSWORD/SESSION_SECRET.** Add optional RESEND_API_KEY, EMAIL_FROM and OWNER_NOTIFICATION_EMAIL only if email is ready.
-5. Deploy to the assigned temporary URL. Set NEXT_PUBLIC_SITE_URL and Supabase Auth Site URL to that exact HTTPS origin, then redeploy so build-time public values match.
-6. Review build/runtime logs without sharing secrets or customer payloads. Supabase is mandatory for persistence on Vercel; a build passing without keys does not mean the runtime is ready.
+1. Use the existing project `laxmi-narayana-estates` in `vamshikrish1503’s team`; do not create a duplicate. It imports the private `vamshi1512/laxmi-narayana-estates-and-homes` repository, branch `main`.
+2. Next.js Runtime is automatic. Repository root, Node 22, build `npm run build`, publish `.next`. Never use static export: server authentication, forms and uploads need functions.
+3. Set the four required site/Supabase variables through Netlify Environment variables. Keep `SUPABASE_SERVICE_ROLE_KEY` marked secret. Do not add LOCAL_ADMIN_EMAIL/PASSWORD/SESSION_SECRET. Optional email keys remain absent.
+4. `NODE_VERSION=22` is configured. Public variables are intentionally embedded by Next.js. Netlify's scan exception `SECRETS_SCAN_OMIT_KEYS` contains only `NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY,NEXT_PUBLIC_SITE_URL,NODE_VERSION`. Secret scanning stays enabled; the service-role key is never excluded.
+5. Production is Public; deploy previews remain Private. The optional Powered by Netlify badge is disabled because it overlaps the mobile contact bar. This setting is available on Free.
+6. Push verified changes to `main`; Netlify builds automatically. Inspect build/runtime logs and test the production URL. Supabase provides durable persistence.
+7. Auth Site URL and NEXT_PUBLIC_SITE_URL are `https://laxmi-narayana-estates.netlify.app`. Allowed exact redirects are that origin's `/admin/login` and `http://localhost:3000/admin/login`. No invitation/reset callback exists.
+8. Keep Netlify and Supabase on Free. Netlify has 300 monthly credits, no saved card and no overage charges; reaching the cap may pause service. Do not start a paid trial or buy a domain without separate owner approval.
 
 ## 5. Optional owner email
 
@@ -78,27 +86,31 @@ Create a Resend account, verify a sender/domain supported by the account, and se
 
 ## 7. Exact client URLs
 
-Replace `ASSIGNED-PROJECT` with Vercel’s actual assigned hostname; these are examples, not claimed deployed links:
+Current real production URLs:
 
 ```text
-https://ASSIGNED-PROJECT.vercel.app/
-https://ASSIGNED-PROJECT.vercel.app/properties
-https://ASSIGNED-PROJECT.vercel.app/properties/royal-heights
-https://ASSIGNED-PROJECT.vercel.app/list-property
-https://ASSIGNED-PROJECT.vercel.app/contact
-https://ASSIGNED-PROJECT.vercel.app/admin/login
-https://ASSIGNED-PROJECT.vercel.app/admin
-https://ASSIGNED-PROJECT.vercel.app/admin/properties/new
-https://ASSIGNED-PROJECT.vercel.app/admin/enquiries
-https://ASSIGNED-PROJECT.vercel.app/admin/site-visits
-https://ASSIGNED-PROJECT.vercel.app/admin/property-submissions
-https://ASSIGNED-PROJECT.vercel.app/admin/settings
+https://laxmi-narayana-estates.netlify.app/
+https://laxmi-narayana-estates.netlify.app/properties
+https://laxmi-narayana-estates.netlify.app/properties/royal-heights
+https://laxmi-narayana-estates.netlify.app/list-property
+https://laxmi-narayana-estates.netlify.app/contact
+https://laxmi-narayana-estates.netlify.app/admin/login
+https://laxmi-narayana-estates.netlify.app/admin
+https://laxmi-narayana-estates.netlify.app/admin/properties/new
+https://laxmi-narayana-estates.netlify.app/admin/enquiries
+https://laxmi-narayana-estates.netlify.app/admin/site-visits
+https://laxmi-narayana-estates.netlify.app/admin/property-submissions
+https://laxmi-narayana-estates.netlify.app/admin/settings
 ```
 
 For every existing project also test `/properties/jaitra`, `/aavaas`, `/aranya-retreat`, `/sterling-orchids`, `/riverside`, `/ixora`, `/grove-park`, `/solitaire`, `/knightwoods` with the **/properties/** prefix on each slug. Create/edit a sample property and remove it after testing. Send the temporary URL to Rajeev manually after verification; collect feedback before final domain setup.
 
 ## 8. Domain, plans and recovery
 
-Connect the final domain later via Vercel Domains and the domain registrar’s DNS. Update canonical origin and Auth URLs; reverify email sender and redeploy. Record domain ownership in CLIENT_HANDOVER.md. Review provider plan eligibility, commercial-use terms, limits and backup facilities at setup; free tiers are not permanent capacity or recovery guarantees.
+Connect the final domain later via Netlify Domain management and the domain registrar’s DNS. Update canonical origin and Auth URLs; reverify email sender and redeploy. Record domain ownership in CLIENT_HANDOVER.md. Review provider plan eligibility, commercial-use terms, limits and backup facilities at setup; free tiers are not permanent capacity or recovery guarantees.
 
 GitHub restores source, not live data/media. Back up PostgreSQL through provider-supported exports/CLI and separately download private Storage objects. Keep exports encrypted outside Git. See [Security and recovery](SECURITY.md).
+
+## Deployment verification record
+
+Production build on Netlify passed. Local lint, type-check, tests and production build passed before deployment; all 14 tests also passed against production. Live RLS denied anonymous and authenticated non-owner private access and mutations. All customer/public routes, ten brochures, manifest/icons and public bundle secret checks passed. Owner UI publication and private lead workflows passed; disposable QA records were removed. Image/PDF browser-upload verification remains pending Chrome file-access approval. Actual phone PWA installation and client business/content acceptance remain to be checked.

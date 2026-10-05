@@ -9,7 +9,7 @@ Customers use the public website to browse and contact you. The admin area is pr
 
 ### 2. How to login
 
-Open `https://YOUR-DOMAIN/admin/login` (replace YOUR-DOMAIN with the supplied testing or final domain). Enter your authorised email `krvlaxminarayanaestatesandhome@gmail.com` and your privately supplied password. Select **Login**. There is no public signup. An expired session requires login again; incorrect credentials show an error.
+Open `https://laxmi-narayana-estates.netlify.app/admin/login`. Enter your authorised email `krvlaxminarayanaestatesandhome@gmail.com` and your privately supplied password. Select **Login**. There is no public signup. An expired session requires login again; incorrect credentials show an error.
 
 ### 3. Dashboard overview
 
@@ -115,4 +115,4 @@ Read the error, check connectivity, keep a copy of unsaved text and try again on
 
 ### 24. Technical support
 
-Developer/support name and contact: **TO BE FILLED AT HANDOVER**. Testing/final domain: **TO BE FILLED AFTER DEPLOYMENT**.
+Developer/support name and contact: **TO BE FILLED AT HANDOVER**. Testing website: **https://laxmi-narayana-estates.netlify.app/**. Final custom domain is pending.

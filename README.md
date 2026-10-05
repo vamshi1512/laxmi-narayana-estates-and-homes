@@ -57,7 +57,7 @@ Open **http://127.0.0.1:3000**, admin **http://127.0.0.1:3000/admin/login**. Rea
 
 | Variable | Required use |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin: local `http://127.0.0.1:3000`, then assigned HTTPS Vercel URL |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin: local `http://127.0.0.1:3000`, then assigned HTTPS hosting URL |
 | `NEXT_PUBLIC_SUPABASE_URL` | Production Supabase project URL |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Production browser-safe anon key; RLS still required |
 | `SUPABASE_SERVICE_ROLE_KEY` | Production secret, server only |
@@ -87,11 +87,11 @@ npm run build
 
 Fourteen tests include two HTTP checks; HTTP checks skip without a running `TEST_BASE_URL`. `verify-api.mjs` is local-only and restores its test data: do not run during concurrent customer entry. CI installs with `npm ci`, runs quality checks, starts the production server for HTTP tests and applies both migrations to an isolated PostgreSQL fixture for RLS tests. That fixture is not a replacement for live Supabase Auth/Storage checks.
 
-A production build works without secrets. A working Vercel runtime requires Supabase. No live deployment has been performed.
+A production build works without secrets. Production persistence requires Supabase. The client-testing deployment is live on Netlify Free: https://laxmi-narayana-estates.netlify.app/ (owner login: /admin/login).
 
 ## Deployment and security
 
-Import the private GitHub repository into Vercel as Next.js; set the required site/Supabase environment variables; deploy to a temporary HTTPS URL; update canonical/Auth URLs and redeploy. Follow the [deployment checklist](docs/DEPLOYMENT_GUIDE.md) before client testing. Free-tier eligibility/limits must be checked with each provider.
+The private GitHub main branch is imported into Netlify as Next.js, with Supabase Free for Auth/database/Storage. Production environment and canonical/Auth URLs are configured. Follow the [deployment checklist](docs/DEPLOYMENT_GUIDE.md) before client testing. Free-tier eligibility/limits must be checked with each provider.
 
 Admin authorization is enforced at server boundaries and RLS. Customer records/notes and submission photos are private. Future owner uploads use Supabase Storage, without Git commits. GitHub holds source/history and bundled marketing assets; database and uploaded media need separate backups. Service/email keys never receive a `NEXT_PUBLIC_` prefix.
 
@@ -109,4 +109,4 @@ Admin authorization is enforced at server boundaries and RLS. Customer records/n
 - [Changelog](docs/CHANGELOG.md)
 - [Brochure source review](data/SOURCE_REVIEW.md)
 
-Confirm business TGRERA, current prices/availability, missing approvals/location details, official logo, final domain and legal/retention wording before public launch. Live Supabase, Resend delivery and device installation remain external deployment checks.
+Confirm business TGRERA, current prices/availability, missing approvals/location details, official logo, final domain and legal/retention wording before public launch. Live Supabase and owner authentication are verified. Resend delivery is deferred; browser upload permission and device installation checks remain pending.
