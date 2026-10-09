@@ -10,7 +10,8 @@ patterns = {
     'GitHub token': r'\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b',
     'provider key': r'\b(?:sb_secret_[A-Za-z0-9_-]{20,}|re_[A-Za-z0-9_-]{24,}|AKIA[A-Z0-9]{16})\b',
     'JWT credential': r'\beyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\b',
-    'secret assignment': r'(?:SUPABASE_SERVICE_ROLE_KEY|RESEND_API_KEY|LOCAL_ADMIN_PASSWORD|LOCAL_SESSION_SECRET|VERCEL_TOKEN|GITHUB_TOKEN)[ \t]*=[ \t]*[\x22\x27]?[A-Za-z0-9_-]{20,}',
+    'secret assignment': r'(?:SUPABASE_SERVICE_ROLE_KEY|RESEND_API_KEY|SMTP_APP_PASSWORD|LOCAL_ADMIN_PASSWORD|LOCAL_SESSION_SECRET|VERCEL_TOKEN|GITHUB_TOKEN)[ \t]*=[ \t]*[\x22\x27]?[A-Za-z0-9_-]{20,}',
+    'SMTP app password assignment': r'SMTP_APP_PASSWORD[ \t]*=[ \t]*[\x22\x27]?[a-z]{16}\b',
     'credential in URL': r'https?://[^\s/:]+:[^\s/@]+@',
 }
 failures = []

@@ -113,6 +113,8 @@ Confirm business TGRERA, current prices/availability, missing approvals/location
 
 ## Contact numbers and enquiry notifications
 
+Gmail SMTP production delivery was verified with one live enquiry and actual receipt in the QA Gmail Inbox on 9 October 2026. The owner recipient was restored and the QA data removed. See [Gmail SMTP setup and verification](docs/GMAIL_SMTP.md). `SMTP_USER` selects SMTP exclusively, preserving the existing Resend credentials without sending duplicate provider notifications. Historical Resend delivery evidence below does not verify Gmail SMTP delivery.
+
 - Primary contact / Rajeev: **+91 96698 89777**
 - Secondary contact (calls only): **+91 98859 97666**
 - WhatsApp: **+91 96698 89777**
